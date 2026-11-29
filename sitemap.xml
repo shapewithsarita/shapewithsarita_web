@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://shapewithsarita.in/</loc><lastmod>2026-10-22</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url><loc>https://shapewithsarita.in/</loc><lastmod>2026-11-29</lastmod><image:image><image:loc>https://shapewithsarita.in/cochsarita.jpeg</image:loc><image:title>Sarita Nawar, certified nutrition coach</image:title></image:image></url>
+<url><loc>https://shapewithsarita.in/international-clients/</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://shapewithsarita.in/7-day-plan-99/</loc></url>
 <url><loc>https://shapewithsarita.in/stronger-after-60/</loc><lastmod>2026-10-23</lastmod></url>
 <url><loc>https://shapewithsarita.in/blog/</loc><lastmod>2026-11-22</lastmod></url>
 <url><loc>https://shapewithsarita.in/blog/weight-loss-injection-protect-muscle-protein-strength-training.html</loc><lastmod>2026-11-22</lastmod></url>
