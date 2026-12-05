@@ -33,7 +33,7 @@
   .progress-label{font-size:12.5px; font-weight:700; letter-spacing:0.05em; color:var(--coral-dark); text-transform:uppercase;}
   .progress-stepname{font-size:12.5px; color:var(--ink-soft); font-weight:600;}
   .progress-track{height:6px; background:var(--line); border-radius:999px; position:relative; overflow:hidden;}
-  .progress-fill{height:100%; background:linear-gradient(90deg, var(--coral), var(--gold)); border-radius:999px; transition:width .3s ease; width:14.28%;}
+  .progress-fill{height:100%; background:linear-gradient(90deg, var(--coral), var(--gold)); border-radius:999px; transition:width .3s ease; width:12.5%;}
 
   main{max-width:640px; margin:0 auto; padding:40px 28px 80px;}
   .panel{display:none;}
@@ -76,6 +76,13 @@
   .btn-back:hover{color:var(--ink);}
   .btn-whatsapp{background:#25D366; color:#fff;}
 
+  .sub-head{font-family:var(--display); font-size:16px; margin:30px 0 16px; padding-top:22px; border-top:1px solid var(--line);}
+  .alert{background:var(--gold-soft); color:#7A5312; border-radius:var(--radius-sm); padding:14px 16px; font-size:13.5px; margin-bottom:20px;}
+  .consent{display:flex; gap:10px; align-items:flex-start; font-size:13.5px; margin-bottom:12px; cursor:pointer;}
+  .consent input{margin-top:4px; accent-color:var(--coral); width:16px; height:16px; flex-shrink:0;}
+  .error{color:var(--coral-dark); font-size:13.5px; font-weight:600; margin-top:20px;}
+  [hidden]{display:none !important;}
+
   /* review */
   .review-block{border:1.5px solid var(--line); border-radius:var(--radius-sm); margin-bottom:14px; overflow:hidden;}
   .review-head{display:flex; justify-content:space-between; align-items:center; padding:14px 18px; background:var(--coral-soft); }
@@ -85,7 +92,7 @@
   .review-row{display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid var(--line); font-size:13.5px; gap:20px;}
   .review-row:last-child{border-bottom:none;}
   .review-row span:first-child{color:var(--ink-soft);}
-  .review-row span:last-child{text-align:right; color:var(--ink); font-weight:600; max-width:60%;}
+  .review-row span:last-child{text-align:right; color:var(--ink); font-weight:600; max-width:60%; overflow-wrap:anywhere; white-space:pre-line;}
 
   .whatsapp-note{background:var(--teal-soft); border-radius:var(--radius-sm); padding:16px 18px; font-size:13.5px; color:var(--teal-dark); margin-bottom:24px; display:flex; gap:10px; align-items:flex-start;}
 
@@ -118,7 +125,7 @@
 
 <div class="progress-wrap">
   <div class="progress-meta">
-    <span class="progress-label" id="stepCounter">Step 1 of 7</span>
+    <span class="progress-label" id="stepCounter">Step 1 of 8</span>
     <span class="progress-stepname" id="stepName">Basic Information</span>
   </div>
   <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
@@ -140,7 +147,16 @@
         <div class="field"><label for="email">Email</label><input type="email" id="email" placeholder="you@example.com"></div>
         <div class="field"><label for="whatsapp">WhatsApp number</label><input type="tel" id="whatsapp" placeholder="+91 98765 43210"></div>
       </div>
-      <div class="field"><label for="city">City</label><input type="text" id="city" placeholder="e.g. Pune"></div>
+      <div class="row2">
+        <div class="field"><label for="city">City</label><input type="text" id="city" placeholder="e.g. Pune"></div>
+        <div class="field"><label for="gender">Gender</label>
+          <select id="gender"><option value="">Select</option><option>Female</option><option>Male</option><option>Other</option><option>Prefer not to say</option></select>
+        </div>
+      </div>
+      <div class="row2">
+        <div class="field"><label for="emergencyName">Emergency contact name</label><input type="text" id="emergencyName" placeholder="Optional"></div>
+        <div class="field"><label for="emergencyPhone">Emergency contact number</label><input type="tel" id="emergencyPhone" placeholder="Optional"></div>
+      </div>
       <div class="field">
         <label>Occupation</label>
         <div class="chip-select" data-field="occupation">
@@ -168,9 +184,96 @@
       <div class="field"><label for="neck">Neck (cm) <span style="color:var(--ink-soft); font-weight:400;"> optional</span></label><input type="number" id="neck" placeholder="Optional"></div>
     </div>
 
-    <!-- STEP 3: GOAL -->
+    <!-- STEP 3: HEALTH & MEDICAL HISTORY -->
     <div class="panel" data-step="3">
-      <div class="eyebrow">03 / Your goal</div>
+      <div class="eyebrow">03 / Health &amp; medical history</div>
+      <h2>Anything we should know about your health?</h2>
+      <p class="intro">This helps Sarita keep your plan safe. Skip any detail you would rather discuss on the call.</p>
+      <div class="field">
+        <label>Do you have any of these conditions?</label>
+        <div class="chip-select" data-field="conditions" data-multi="true">
+          <div class="chip-opt" data-value="None">None</div>
+          <div class="chip-opt" data-value="Diabetes / prediabetes">Diabetes / prediabetes</div>
+          <div class="chip-opt" data-value="High blood pressure">High blood pressure</div>
+          <div class="chip-opt" data-value="High cholesterol">High cholesterol</div>
+          <div class="chip-opt" data-value="Thyroid">Thyroid</div>
+          <div class="chip-opt" data-value="PCOS / PCOD">PCOS / PCOD</div>
+          <div class="chip-opt" data-value="Heart condition">Heart condition</div>
+          <div class="chip-opt" data-value="Asthma">Asthma</div>
+          <div class="chip-opt" data-value="Arthritis / joint problem">Arthritis / joint problem</div>
+          <div class="chip-opt" data-value="Digestive issues">Digestive issues</div>
+          <div class="chip-opt" data-value="Anaemia">Anaemia</div>
+          <div class="chip-opt" data-value="Other">Other</div>
+        </div>
+        <div class="hint">Select all that apply.</div>
+      </div>
+      <div class="field"><label for="medicalDetails">Details of any medical condition (past or present)</label>
+        <textarea id="medicalDetails" placeholder="e.g. hypothyroid since 2021 — leave blank if none"></textarea>
+      </div>
+      <div class="field"><label for="medications">Current medicines or supplements</label>
+        <textarea id="medications" placeholder="e.g. thyroid tablet, vitamin D — leave blank if none"></textarea>
+      </div>
+      <div class="field"><label for="surgeries">Past surgeries, injuries or hospital stays (with year)</label>
+        <textarea id="surgeries" placeholder="e.g. C-section 2022, knee injury 2019 — leave blank if none"></textarea>
+      </div>
+      <div class="field">
+        <label>Any pain or discomfort when moving?</label>
+        <div class="chip-select" data-field="painAreas" data-multi="true">
+          <div class="chip-opt" data-value="None">None</div>
+          <div class="chip-opt" data-value="Neck">Neck</div>
+          <div class="chip-opt" data-value="Shoulder">Shoulder</div>
+          <div class="chip-opt" data-value="Lower back">Lower back</div>
+          <div class="chip-opt" data-value="Hip">Hip</div>
+          <div class="chip-opt" data-value="Knee">Knee</div>
+          <div class="chip-opt" data-value="Ankle / foot">Ankle / foot</div>
+          <div class="chip-opt" data-value="Wrist">Wrist</div>
+          <div class="chip-opt" data-value="Other">Other</div>
+        </div>
+        <div class="hint">Select all that apply.</div>
+      </div>
+      <div class="field">
+        <label>Have you experienced any of these?</label>
+        <div class="chip-select" data-field="symptoms" data-multi="true">
+          <div class="chip-opt" data-value="None">None</div>
+          <div class="chip-opt" data-value="Chest pain during activity">Chest pain during activity</div>
+          <div class="chip-opt" data-value="Fainting or dizziness">Fainting or dizziness</div>
+          <div class="chip-opt" data-value="Unusual breathlessness">Unusual breathlessness</div>
+          <div class="chip-opt" data-value="Doctor advised limiting exercise">Doctor advised limiting exercise</div>
+        </div>
+        <div class="hint">Select all that apply.</div>
+      </div>
+      <div class="alert" id="doctorNote" hidden>Please check with your doctor before starting any exercise, and tell Sarita about this on your call.</div>
+      <div class="field"><label for="familyHistory">Family medical history</label>
+        <textarea id="familyHistory" placeholder="e.g. diabetes, heart disease, blood pressure — optional"></textarea>
+      </div>
+      <div id="womensHealth" hidden>
+      <h3 class="sub-head">Women's health</h3>
+      <div class="field">
+        <label>Which applies to you right now?</label>
+        <div class="chip-select" data-field="pregnancy">
+          <div class="chip-opt" data-value="None of these">None of these</div>
+          <div class="chip-opt" data-value="Pregnant">Pregnant</div>
+          <div class="chip-opt" data-value="Delivered in the last 12 months">Delivered in the last 12 months</div>
+          <div class="chip-opt" data-value="Breastfeeding">Breastfeeding</div>
+          <div class="chip-opt" data-value="Trying to conceive">Trying to conceive</div>
+        </div>
+      </div>
+      <div class="field">
+        <label>Menstrual cycle</label>
+        <div class="chip-select" data-field="cycle">
+          <div class="chip-opt" data-value="Regular">Regular</div>
+          <div class="chip-opt" data-value="Irregular">Irregular</div>
+          <div class="chip-opt" data-value="Perimenopause">Perimenopause</div>
+          <div class="chip-opt" data-value="Menopause">Menopause</div>
+          <div class="chip-opt" data-value="Prefer not to say">Prefer not to say</div>
+        </div>
+      </div>
+      </div>
+    </div>
+
+    <!-- STEP 4: GOAL -->
+    <div class="panel" data-step="4">
+      <div class="eyebrow">04 / Your goal</div>
       <h2>What are you working toward?</h2>
       <p class="intro">Pick the one that matters most right now this shapes everything Sarita builds for you.</p>
       <div class="field">
@@ -185,11 +288,20 @@
           <div class="chip-opt" data-value="Other">Other</div>
         </div>
       </div>
+      <div class="row2">
+        <div class="field"><label for="targetWeight">Target weight (kg)</label><input type="number" id="targetWeight" placeholder="Optional"></div>
+        <div class="field"><label for="timeline">When would you like to see results?</label>
+          <select id="timeline"><option value="">Select</option><option>1–3 months</option><option>3–6 months</option><option>6–12 months</option><option>No fixed timeline</option></select>
+        </div>
+      </div>
+      <div class="field"><label for="pastAttempts">What have you tried before, and how did it go?</label>
+        <textarea id="pastAttempts" placeholder="e.g. gym for 2 months, keto diet — optional"></textarea>
+      </div>
     </div>
 
-    <!-- STEP 4: LIFESTYLE -->
-    <div class="panel" data-step="4">
-      <div class="eyebrow">04 / Lifestyle</div>
+    <!-- STEP 5: LIFESTYLE -->
+    <div class="panel" data-step="5">
+      <div class="eyebrow">05 / Lifestyle</div>
       <h2>Tell us about your day-to-day.</h2>
       <p class="intro">Your plan only works if it fits the life you're actually living.</p>
       <div class="row2">
@@ -225,11 +337,46 @@
           <div class="chip-opt" data-value="Significantly">Significantly</div>
         </div>
       </div>
+      <div class="row2">
+        <div class="field"><label for="stress">Stress level</label>
+          <select id="stress"><option value="">Select</option><option>Low</option><option>Moderate</option><option>High</option><option>Very high</option></select>
+        </div>
+        <div class="field"><label for="workoutTime">Preferred workout time</label>
+          <select id="workoutTime"><option value="">Select</option><option>Early morning</option><option>Late morning</option><option>Afternoon</option><option>Evening</option><option>Night</option><option>Varies</option></select>
+        </div>
+      </div>
+      <div class="field">
+        <label>Where would you like to work out?</label>
+        <div class="chip-select" data-field="workoutPlace">
+          <div class="chip-opt" data-value="Home">Home</div>
+          <div class="chip-opt" data-value="Gym">Gym</div>
+          <div class="chip-opt" data-value="Outdoors">Outdoors</div>
+          <div class="chip-opt" data-value="Not sure">Not sure</div>
+        </div>
+      </div>
+      <div class="field"><label for="equipment">Equipment you have</label><input type="text" id="equipment" placeholder="e.g. dumbbells, resistance band, yoga mat, none"></div>
+      <div class="field">
+        <label>Do you smoke or use tobacco?</label>
+        <div class="chip-select" data-field="smoking">
+          <div class="chip-opt" data-value="No">No</div>
+          <div class="chip-opt" data-value="Occasionally">Occasionally</div>
+          <div class="chip-opt" data-value="Daily">Daily</div>
+        </div>
+      </div>
+      <div class="field">
+        <label>Do you drink alcohol?</label>
+        <div class="chip-select" data-field="alcohol">
+          <div class="chip-opt" data-value="No">No</div>
+          <div class="chip-opt" data-value="Occasionally">Occasionally</div>
+          <div class="chip-opt" data-value="Weekly">Weekly</div>
+          <div class="chip-opt" data-value="Daily">Daily</div>
+        </div>
+      </div>
     </div>
 
-    <!-- STEP 5: NUTRITION -->
-    <div class="panel" data-step="5">
-      <div class="eyebrow">05 / Nutrition</div>
+    <!-- STEP 6: NUTRITION -->
+    <div class="panel" data-step="6">
+      <div class="eyebrow">06 / Nutrition</div>
       <h2>What does your food look like right now?</h2>
       <p class="intro">Your plan works with what you already cook and eat not against it.</p>
       <div class="field">
@@ -265,10 +412,10 @@
       </div>
     </div>
 
-    <!-- STEP 6: BIGGEST DIFFICULTY (the gold question) -->
-    <div class="panel" data-step="6">
+    <!-- STEP 7: BIGGEST DIFFICULTY (the gold question) -->
+    <div class="panel" data-step="7">
       <div class="gold-badge">✨ This one matters most</div>
-      <div class="eyebrow">06 / Your biggest difficulty</div>
+      <div class="eyebrow">07 / Your biggest difficulty</div>
       <h2>What's the biggest thing stopping you from reaching your goal?</h2>
       <p class="intro">Be honest this single answer shapes how Sarita coaches you from day one.</p>
       <div class="option-grid" data-field="difficulty">
@@ -285,17 +432,19 @@
       </div>
     </div>
 
-    <!-- STEP 7: REVIEW -->
-    <div class="panel" data-step="7">
-      <div class="eyebrow">07 / Review &amp; submit</div>
+    <!-- STEP 8: REVIEW -->
+    <div class="panel" data-step="8">
+      <div class="eyebrow">08 / Review &amp; submit</div>
       <h2>Check everything before you send it to Sarita.</h2>
       <p class="intro">You can edit any section below.</p>
       <div id="reviewContainer"></div>
       <div class="whatsapp-note">💬 <span>Sarita personally reviews every assessment and will message you on <strong>WhatsApp within 24 hours</strong> with next steps — no payment needed to submit this.</span></div>
+      <label class="consent"><input type="checkbox" id="consent"><span>The information above is accurate. I agree that ShapeWithSarita may store it, including my health details, and use it to plan my coaching and contact me.</span></label>
+      <label class="consent"><input type="checkbox" id="disclaimer"><span>I understand that coaching is not medical advice, and I will consult a doctor about any health concern before starting.</span></label>
     </div>
 
     <!-- SUCCESS + NEXT STEPS -->
-    <div class="panel" data-step="8">
+    <div class="panel" data-step="9">
       <div class="success">
         <div class="mark-lg">🌿</div>
         <h2>Your assessment is with Sarita.</h2>
@@ -316,6 +465,8 @@
       </div>
     </div>
 
+    <div class="error" id="formError" role="alert" hidden></div>
+
     <div class="nav-buttons" id="navButtons">
       <button type="button" class="btn btn-back" id="backBtn" onclick="goStep(current-1)">← Back</button>
       <button type="button" class="btn btn-primary" id="nextBtn">Continue</button>
@@ -327,19 +478,36 @@
   // Google Apps Script Web App URL
   const SHEET_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycby9oipvgIFvd_0d3MZhKsj9_k-7rNCKiwMRifGHneYriVkeKVFqEVsYzZZDDFAeX98-/exec';
 
-  const stepNames = ['Basic Information','Body Measurements','Your Goal','Lifestyle','Nutrition','Biggest Difficulty','Review & Submit'];
-  const totalSteps = 7;
+  const stepNames = ['Basic Information','Body Measurements','Health History','Your Goal','Lifestyle','Nutrition','Biggest Difficulty','Review & Submit'];
+  const totalSteps = 8;
   let current = 1;
   const data = {};
 
   document.querySelectorAll('.chip-select .chip-opt').forEach(opt=>{
+    opt.tabIndex = 0;
+    opt.setAttribute('role','button');
+    opt.addEventListener('keydown', e=>{
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); opt.click(); }
+    });
     opt.addEventListener('click', ()=>{
       const group = opt.parentElement;
-      const field = group.dataset.field;    
-      group.querySelectorAll('.chip-opt').forEach(o=>o.classList.remove('selected'));
-      opt.classList.add('selected');
-      data[field] = opt.dataset.value;
+      const field = group.dataset.field;
+      const chips = [...group.querySelectorAll('.chip-opt')];
+      if(group.dataset.multi){
+        // "None" cannot be combined with other choices
+        if(opt.dataset.value === 'None') chips.forEach(o=>{ if(o!==opt) o.classList.remove('selected'); });
+        else chips.filter(o=>o.dataset.value==='None').forEach(o=>o.classList.remove('selected'));
+        opt.classList.toggle('selected');
+      } else {
+        chips.forEach(o=>o.classList.remove('selected'));
+        opt.classList.add('selected');
+      }
+      data[field] = chips.filter(o=>o.classList.contains('selected')).map(o=>o.dataset.value).join(', ');
+      if(field === 'symptoms') document.getElementById('doctorNote').hidden = !data[field] || data[field] === 'None';
     });
+  });
+  document.getElementById('gender').addEventListener('change', e=>{
+    document.getElementById('womensHealth').hidden = e.target.value !== 'Female';
   });
   document.querySelectorAll('.option-grid .option-card').forEach(opt=>{
     opt.addEventListener('click', ()=>{
@@ -351,27 +519,41 @@
   });
 
   function collectTextInputs(){
-    ['name','age','email','whatsapp','city','height','weight','waist','hip','neck','steps','sittingHours','sleep','water','workSchedule','allergies','breakfast','lunch','snack','dinner'].forEach(id=>{
+    ['name','age','email','whatsapp','city','gender','emergencyName','emergencyPhone','medicalDetails','medications','surgeries','familyHistory','targetWeight','timeline','pastAttempts','stress','workoutTime','equipment','height','weight','waist','hip','neck','steps','sittingHours','sleep','water','workSchedule','allergies','breakfast','lunch','snack','dinner'].forEach(id=>{
       const el = document.getElementById(id);
-      if(el) data[id] = el.value;
+      if(el) data[id] = el.value.trim();
     });
+    if(data.gender !== 'Female'){ delete data.pregnancy; delete data.cycle; }
+    data.consent = document.getElementById('consent').checked && document.getElementById('disclaimer').checked ? 'Yes' : 'No';
+  }
+
+  // Show typed text as text, never as HTML
+  function esc(v){
+    return String(v).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  }
+
+  function showError(msg){
+    const box = document.getElementById('formError');
+    box.textContent = msg;
+    box.hidden = !msg;
   }
 
   function buildReview(){
     collectTextInputs();
     const sections = [
-      {title:'Basic information', step:1, rows:[['Name',data.name],['Age',data.age],['Email',data.email],['WhatsApp',data.whatsapp],['City',data.city],['Occupation',data.occupation]]},
+      {title:'Basic information', step:1, rows:[['Name',data.name],['Age',data.age],['Email',data.email],['WhatsApp',data.whatsapp],['City',data.city],['Gender',data.gender],['Emergency contact',[data.emergencyName,data.emergencyPhone].filter(Boolean).join(', ')],['Occupation',data.occupation]]},
       {title:'Body measurements', step:2, rows:[['Height',data.height?data.height+' cm':''],['Weight',data.weight?data.weight+' kg':''],['Waist',data.waist?data.waist+' cm':''],['Hip',data.hip?data.hip+' cm':''],['Neck',data.neck?data.neck+' cm':'Not provided']]},
-      {title:'Your goal', step:3, rows:[['Primary goal',data.goal]]},
-      {title:'Lifestyle', step:4, rows:[['Average steps',data.steps],['Currently exercise',data.exercise],['Sitting hours',data.sittingHours],['Sleep',data.sleep],['Water',data.water?data.water+' glasses/day':''],['Work schedule',data.workSchedule],['Family responsibilities',data.family]]},
-      {title:'Nutrition', step:5, rows:[['Diet preference',data.diet],['Allergies/intolerances',data.allergies||'None listed'],['Breakfast',data.breakfast],['Lunch',data.lunch],['Evening snack',data.snack],['Dinner',data.dinner],['Eating outside',data.eatingout]]},
-      {title:'Biggest difficulty', step:6, rows:[['What\'s stopping you',data.difficulty]]},
+      {title:'Health & medical history', step:3, rows:[['Conditions',data.conditions],['Details',data.medicalDetails],['Medicines/supplements',data.medications],['Surgeries/injuries',data.surgeries],['Pain areas',data.painAreas],['Symptoms',data.symptoms],['Family history',data.familyHistory],...(data.gender==='Female'?[['Pregnancy/postpartum',data.pregnancy],['Menstrual cycle',data.cycle]]:[])]},
+      {title:'Your goal', step:4, rows:[['Primary goal',data.goal],['Target weight',data.targetWeight?data.targetWeight+' kg':''],['Timeline',data.timeline],['Tried before',data.pastAttempts]]},
+      {title:'Lifestyle', step:5, rows:[['Average steps',data.steps],['Currently exercise',data.exercise],['Sitting hours',data.sittingHours],['Sleep',data.sleep],['Water',data.water?data.water+' glasses/day':''],['Work schedule',data.workSchedule],['Family responsibilities',data.family],['Stress level',data.stress],['Workout time',data.workoutTime],['Workout place',data.workoutPlace],['Equipment',data.equipment],['Smoking/tobacco',data.smoking],['Alcohol',data.alcohol]]},
+      {title:'Nutrition', step:6, rows:[['Diet preference',data.diet],['Allergies/intolerances',data.allergies||'None listed'],['Breakfast',data.breakfast],['Lunch',data.lunch],['Evening snack',data.snack],['Dinner',data.dinner],['Eating outside',data.eatingout]]},
+      {title:'Biggest difficulty', step:7, rows:[['What\'s stopping you',data.difficulty]]},
     ];
     document.getElementById('reviewContainer').innerHTML = sections.map(s=>`
       <div class="review-block">
         <div class="review-head"><span>${s.title}</span><button type="button" onclick="goStep(${s.step})">Edit</button></div>
         <div class="review-rows">
-          ${s.rows.map(r=>`<div class="review-row"><span>${r[0]}</span><span>${r[1] && r[1].length ? r[1] : '—'}</span></div>`).join('')}
+          ${s.rows.map(r=>`<div class="review-row"><span>${r[0]}</span><span>${r[1] && r[1].length ? esc(r[1]) : '—'}</span></div>`).join('')}
         </div>
       </div>`).join('');
   }
@@ -382,6 +564,7 @@
     document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
     document.querySelector(`.panel[data-step="${n}"]`).classList.add('active');
     current = n;
+    showError('');
 
     const progWrap = document.querySelector('.progress-wrap');
     const navButtons = document.getElementById('navButtons');
@@ -403,6 +586,16 @@
 
   async function submitAssessment(){
     collectTextInputs();
+    if(!data.name || !data.whatsapp){
+      goStep(1);
+      showError('Please enter your name and WhatsApp number so Sarita can reach you.');
+      return;
+    }
+    if(data.consent !== 'Yes'){
+      showError('Please tick both boxes above to submit.');
+      return;
+    }
+    showError('');
     const nextBtn = document.getElementById('nextBtn');
     const originalText = nextBtn.textContent;
     nextBtn.textContent = 'Submitting…';
@@ -418,6 +611,10 @@
         });
       } catch(err){
         console.error('Submission error:', err);
+        nextBtn.textContent = originalText;
+        nextBtn.disabled = false;
+        showError('Could not send your assessment. Please check your internet connection and try again.');
+        return;
       }
     } else {
       console.warn('SHEET_WEBHOOK_URL is not set.');
