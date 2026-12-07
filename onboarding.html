@@ -166,6 +166,18 @@
           <div class="chip-opt" data-value="Other">Other</div>
         </div>
       </div>
+      <div class="field">
+        <label>How did you hear about ShapeWithSarita?</label>
+        <div class="chip-select" data-field="source">
+          <div class="chip-opt" data-value="Instagram">Instagram</div>
+          <div class="chip-opt" data-value="Facebook">Facebook</div>
+          <div class="chip-opt" data-value="YouTube">YouTube</div>
+          <div class="chip-opt" data-value="Google search">Google search</div>
+          <div class="chip-opt" data-value="WhatsApp">WhatsApp</div>
+          <div class="chip-opt" data-value="Friend / family referral">Friend / family referral</div>
+          <div class="chip-opt" data-value="Other">Other</div>
+        </div>
+      </div>
     </div>
 
     <!-- STEP 2: BODY MEASUREMENTS -->
@@ -541,7 +553,7 @@
   function buildReview(){
     collectTextInputs();
     const sections = [
-      {title:'Basic information', step:1, rows:[['Name',data.name],['Age',data.age],['Email',data.email],['WhatsApp',data.whatsapp],['City',data.city],['Gender',data.gender],['Emergency contact',[data.emergencyName,data.emergencyPhone].filter(Boolean).join(', ')],['Occupation',data.occupation]]},
+      {title:'Basic information', step:1, rows:[['Name',data.name],['Age',data.age],['Email',data.email],['WhatsApp',data.whatsapp],['City',data.city],['Gender',data.gender],['Emergency contact',[data.emergencyName,data.emergencyPhone].filter(Boolean).join(', ')],['Occupation',data.occupation],['Heard about us from',data.source]]},
       {title:'Body measurements', step:2, rows:[['Height',data.height?data.height+' cm':''],['Weight',data.weight?data.weight+' kg':''],['Waist',data.waist?data.waist+' cm':''],['Hip',data.hip?data.hip+' cm':''],['Neck',data.neck?data.neck+' cm':'Not provided']]},
       {title:'Health & medical history', step:3, rows:[['Conditions',data.conditions],['Details',data.medicalDetails],['Medicines/supplements',data.medications],['Surgeries/injuries',data.surgeries],['Pain areas',data.painAreas],['Symptoms',data.symptoms],['Family history',data.familyHistory],...(data.gender==='Female'?[['Pregnancy/postpartum',data.pregnancy],['Menstrual cycle',data.cycle]]:[])]},
       {title:'Your goal', step:4, rows:[['Primary goal',data.goal],['Target weight',data.targetWeight?data.targetWeight+' kg':''],['Timeline',data.timeline],['Tried before',data.pastAttempts]]},
