@@ -10,7 +10,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lifestyle &amp; Weight Loss Coach for Indian Women | ShapeWithSarita</title>
-<meta name="description" content="Online weight loss coach for Indian women: Indian diet plan using food you already cook, 20-minute home workouts, daily WhatsApp support. 7-day starter plan for just ₹99.">
+<meta name="description" content="1-to-1 online weight loss coach for Indian women: customised Indian diet plan from food you already cook, 20-minute home workouts, weekly progress report and daily WhatsApp support. 7-day starter plan ₹99.">
 <link rel="canonical" href="https://shapewithsarita.in/">
 <link rel="alternate" hreflang="en-IN" href="https://shapewithsarita.in/">
 <link rel="alternate" hreflang="x-default" href="https://shapewithsarita.in/">
@@ -348,7 +348,8 @@
   @media(max-width:760px){
     .mbar{display:flex; gap:10px; position:fixed; left:0; right:0; bottom:0; z-index:60; padding:10px 12px calc(10px + env(safe-area-inset-bottom)); background:rgba(253,246,238,0.96); border-top:1px solid #EEE1D0; backdrop-filter:blur(8px);}
     .mbar a{flex:1; display:flex; align-items:center; justify-content:center; min-height:48px; border-radius:999px; font-weight:700; font-size:15px; text-decoration:none; color:#fff;}
-    .mbar .m1{background:#DD5B3E;} .mbar .m2{background:#25D366;}
+    .mbar .m1{background:#DD5B3E;} .mbar .m2{background:#25D366;} .mbar .m3{background:#1E7A6C;}
+    .mbar{gap:6px;} .mbar a{font-size:13px; text-align:center; line-height:1.2; padding:0 4px;}
     .float-wa{display:none !important;}
     body{padding-bottom:72px;}
   }
@@ -375,6 +376,216 @@
     .float-wa{width:50px; height:50px; font-size:22px; bottom:18px; right:18px;}
   }
   @media(prefers-reduced-motion:reduce){*{transition:none !important; scroll-behavior:auto !important;}}
+  /* ---------- REDESIGN: nav ---------- */
+  .navbar{padding:12px 28px;}
+  nav.links{gap:6px; margin:0 auto;}
+  nav.links button{font-size:15px; padding:9px 16px;}
+  .nav-actions .btn{padding:11px 22px; font-size:14px;}
+  /* ---------- REDESIGN: why section ---------- */
+  .why{padding-top:48px;}
+  .why .hl{color:var(--coral);}
+  .why-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:34px;}
+  .why-card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:24px 20px; box-shadow:0 6px 20px rgba(36,28,21,.05); border-top:4px solid var(--teal);}
+  .why-card:nth-child(odd){border-top-color:var(--coral);}
+  .why-ic{display:flex; align-items:center; justify-content:center; width:48px; height:48px; border-radius:14px; background:var(--coral-soft); font-size:24px; margin-bottom:14px;}
+  .why-card:nth-child(even) .why-ic{background:var(--teal-soft);}
+  .why-card h3{font-size:17px; margin-bottom:8px;}
+  .why-card p{font-size:14px; line-height:1.6;}
+  @media(max-width:1000px){.why-grid{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:560px){.why-grid{grid-template-columns:1fr;}}
+  /* ---------- REDESIGN: program cards ---------- */
+  .trust-strip{display:flex; flex-wrap:wrap; gap:10px; margin-top:22px;}
+  .trust-strip span{font-size:13px; font-weight:700; color:var(--teal-dark); background:var(--teal-soft); padding:8px 14px; border-radius:999px;}
+  .prog-foot{margin-top:26px; font-size:15px;}
+  .prog-foot a{color:var(--coral-dark); font-weight:700; text-decoration:underline;}
+  .prog-card{position:relative; padding:0 22px 22px; gap:12px; overflow:hidden;}
+  .prog-hero{display:flex; align-items:center; gap:12px; margin:0 -22px 4px; padding:20px 22px; background:linear-gradient(135deg,var(--coral-soft),#FFF6EA);}
+  .prog-card.c-teal .prog-hero{background:linear-gradient(135deg,var(--teal-soft),#F3FAF8);}
+  .prog-card.c-gold .prog-hero{background:linear-gradient(135deg,var(--gold-soft),#FFF8EA);}
+  .prog-emoji{display:flex; align-items:center; justify-content:center; width:54px; height:54px; border-radius:16px; background:#fff; font-size:28px; box-shadow:0 6px 14px rgba(36,28,21,.12);}
+  .prog-badge{position:absolute; top:14px; right:14px; z-index:2; background:var(--ink); color:#fff; font-size:11px; font-weight:700; padding:5px 11px; border-radius:999px; letter-spacing:.03em;}
+  .prog-card p{font-size:13.5px; line-height:1.55;}
+  .prog-list{gap:7px;}
+  .prog-list li{font-size:13px; color:var(--ink);}
+  .prog-buy{margin-top:auto; background:#FFFBF6; border:1px dashed var(--line); border-radius:14px; padding:14px;}
+  .prog-dur-lbl{display:block; font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; color:var(--ink-soft); margin-bottom:6px;}
+  .prog-buy .dur-select{width:100%; padding:9px 10px; font-size:14px;}
+  .price-box{margin-top:12px;}
+  .price-main{font-family:var(--display); font-weight:800; font-size:32px; line-height:1.1; color:var(--coral-dark);}
+  .prog-card.c-teal .price-main{color:var(--teal-dark);}
+  .prog-card.c-gold .price-main{color:#9A6B1F;}
+  .price-main.price-quote{font-size:22px;}
+  .price-was{display:flex; align-items:center; gap:8px; margin-top:4px; font-size:13px; color:var(--ink-soft);}
+  .save-pill{background:#E6F4D8; color:#2F6B12; font-weight:700; font-size:11.5px; padding:3px 9px; border-radius:999px;}
+  .price-day{margin-top:4px; font-size:12.5px; font-weight:600; color:var(--ink-soft);}
+  .prog-card .btn{width:100%; justify-content:center; margin-top:2px; padding:14px 18px; font-size:14.5px;}
+  .prog-reply{text-align:center; font-size:12px; font-weight:600; color:var(--ink-soft);}
+  /* ---------- POLISH: global rhythm ---------- */
+  html,body{overflow-x:clip;}
+  section.view{padding:0 0 72px;}
+  #home{padding-bottom:40px;}
+  .hero{padding:48px 0 24px;}
+  .blk{padding-top:80px;}
+  .blk-tight{padding-top:20px;}
+  .wrap > h2{max-width:780px;}
+  .eyebrow{margin-bottom:14px;}
+  .hero-quote{margin-top:22px; padding:18px 20px; border-left:4px solid var(--coral); background:#fff; border-radius:12px; box-shadow:0 6px 18px rgba(36,28,21,.06);}
+  .hero-quote p{color:var(--ink); font-size:15px; line-height:1.6;}
+  .hero-quote .btn{margin-top:14px;}
+  .hero-ctas{margin-top:4px;}
+  .coachline{margin-top:24px;}
+  /* sound-like-you */
+  .sound{background:linear-gradient(135deg,var(--coral-soft),#FFF6EA); border:1px solid var(--line); border-radius:28px; padding:48px 32px; text-align:center;}
+  .quote-row{display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin:24px 0 22px;}
+  .quote-row span{background:#fff; border-radius:999px; padding:11px 20px; font-weight:600; font-size:15px; color:var(--ink); box-shadow:0 4px 12px rgba(36,28,21,.07);}
+  .sound-end{font-weight:700; font-size:18px; color:var(--coral-dark);}
+  .sound h2{margin:0 auto;}
+  .help{text-align:center;}
+  .help h2{margin:0 auto;}
+  .help .lede{margin:14px auto 26px;}
+  .help-grid{display:grid; grid-template-columns:repeat(4,auto); gap:14px; justify-content:center;}
+  .help-grid .btn{justify-content:center;}
+  .help-note{margin-top:18px; font-size:14px;}
+  /* cards and bands */
+  .card-grid{margin-top:36px; align-items:stretch;}
+  .band{padding:34px 36px;}
+  .band > div:first-child{flex:1 1 380px; min-width:0;}
+  .cta-band{margin:0 28px;}
+  .btn{min-height:44px; justify-content:center; text-align:center;}
+  .prog-foot{margin-top:28px;}
+  /* mobile stack: avoid overlapping floating widgets */
+  body:has(#swsPop:not([hidden])) #jnyNudge{display:none !important;}
+  @media(max-width:1100px){.card-grid{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:900px){
+    .hero{padding:32px 0 8px;}
+    .blk{padding-top:64px;}
+    .help-grid{grid-template-columns:repeat(2,1fr);}
+    .band{padding:28px 26px;}
+  }
+  @media(max-width:600px){
+    .navbar{padding:10px 16px;}
+    .brand{font-size:17px;}
+    .brand .mark{width:22px; height:22px;}
+    .nav-actions{gap:6px;}
+    .nav-actions .btn{padding:9px 14px; font-size:12.5px; min-height:40px;}
+    .mobile-panel{padding:6px 20px 18px;}
+    .hero{padding:24px 0 0;}
+    .hero h1{font-size:29px; line-height:1.18;}
+    .lede{font-size:16px;}
+    .hero-ctas{flex-direction:column; align-items:stretch; gap:8px;}
+    .hero-ctas .btn-text{padding:8px 0;}
+    .hero-stage{min-height:500px; border-radius:22px;}
+    .blk{padding-top:52px;}
+    .sound{padding:32px 18px; border-radius:22px;}
+    .quote-row span{font-size:14px; padding:10px 16px;}
+    .help-grid{grid-template-columns:1fr;}
+    .why-card, .prog-card{padding-left:20px; padding-right:20px;}
+    .prog-hero{margin-left:-20px; margin-right:-20px; padding:16px 20px;}
+    .trust-strip span{font-size:12.5px; padding:7px 12px;}
+    .band{padding:24px 20px; border-radius:20px;}
+    .band-actions{width:100%;}
+    .band-actions .btn{flex:1 1 100%;}
+    .chip{font-size:13px; padding:9px 14px;}
+    .cta-band{margin:0 12px; padding:48px 0; border-radius:22px;}
+    section.view{padding-bottom:48px;}
+    footer{padding:40px 0 24px;}
+    .terms-container{padding:24px 18px;}
+    .step{grid-template-columns:44px 1fr; gap:14px; padding:20px;}
+  }
+  /* ---------- REDESIGN v2: clear journey ---------- */
+  .hero h1{font-size:clamp(30px,4vw,46px); line-height:1.15;}
+  .hero-trust{display:grid; grid-template-columns:1fr 1fr; gap:8px 18px; margin-top:22px; max-width:520px;}
+  .hero-trust li{font-size:14px; font-weight:600; color:var(--ink); padding-left:22px; position:relative;}
+  .hero-trust li::before{content:'✓'; position:absolute; left:0; color:var(--teal); font-weight:800;}
+  .hero-abroad{margin-top:14px; font-size:14px; font-weight:600;}
+  .hero-abroad a{color:var(--teal-dark);}
+  .sound{padding:34px 28px;}
+  .sound h2{font-size:clamp(22px,2.6vw,30px);}
+  .why .lede{margin-top:12px; max-width:620px;}
+  .how-steps{list-style:none; display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:32px; counter-reset:none;}
+  .how-steps li{position:relative; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:26px 22px; box-shadow:0 6px 20px rgba(36,28,21,.05);}
+  .how-steps li:not(:last-child)::after{content:'→'; position:absolute; right:-17px; top:50%; transform:translateY(-50%); z-index:2; width:28px; height:28px; border-radius:50%; background:var(--coral); color:#fff; display:flex; align-items:center; justify-content:center; font-size:14px; font-weight:700;}
+  .how-n{display:flex; align-items:center; justify-content:center; width:40px; height:40px; border-radius:50%; background:var(--coral-soft); color:var(--coral-dark); font-family:var(--display); font-weight:800; margin-bottom:14px;}
+  .how-steps h3{font-size:18px; margin-bottom:6px;}
+  .how-steps p{font-size:14px;}
+  .starter{display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-top:28px; padding:20px 24px; background:var(--gold-soft); border:1px dashed var(--gold); border-radius:16px;}
+  .starter b{display:block; color:var(--ink); font-size:16px;}
+  .starter span{font-size:14px; color:var(--ink-soft);}
+  .lead-card{display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; background:linear-gradient(135deg,var(--teal) 0%,var(--teal-dark) 100%); border-radius:28px; padding:44px;}
+  .lead-copy .eyebrow{color:#BFE6DC;}
+  .lead-copy h2{color:#fff;}
+  .lead-list{margin-top:20px; display:flex; flex-direction:column; gap:10px;}
+  .lead-list li{color:#E3F4EF; font-size:15.5px; padding-left:26px; position:relative;}
+  .lead-list li::before{content:'✓'; position:absolute; left:0; color:#8FE3C8; font-weight:800;}
+  .lead-form{background:#fff; border-radius:20px; padding:26px; box-shadow:0 20px 50px rgba(0,0,0,.18);}
+  .lead-form label{display:block; font-size:13px; font-weight:700; color:var(--ink); margin:12px 0 6px;}
+  .lead-form label:first-child{margin-top:0;}
+  .lead-form input,.lead-form select{width:100%; padding:13px 14px; border:1.5px solid var(--line); border-radius:10px; font-size:16px; font-family:var(--body); background:var(--bg); color:var(--ink);}
+  .lead-form input:focus,.lead-form select:focus{border-color:var(--coral); outline:none;}
+  .lead-form .btn{width:100%; margin-top:18px; padding:15px 20px; font-size:15.5px;}
+  .lf-err{color:var(--coral-dark); font-size:13px; margin-top:8px; min-height:0;}
+  .lf-fine{font-size:12px; margin-top:12px; text-align:center;}
+  .more-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px;}
+  .more-card{display:flex; flex-direction:column; gap:8px; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:24px; box-shadow:0 6px 20px rgba(36,28,21,.05); transition:transform .15s ease, border-color .15s ease;}
+  .more-card:hover{transform:translateY(-3px); border-color:var(--coral);}
+  .more-card > span{font-size:30px;}
+  .more-card h3{font-size:18px;}
+  .more-card p{font-size:14px; flex:1;}
+  .more-card b{font-size:14px; color:var(--coral-dark);}
+  @media(max-width:900px){
+    .how-steps{grid-template-columns:1fr;}
+    .how-steps li:not(:last-child)::after{content:'↓'; right:auto; left:50%; top:auto; bottom:-17px; transform:translateX(-50%);}
+    .lead-card{grid-template-columns:1fr; gap:28px; padding:32px 24px;}
+    .more-grid{grid-template-columns:1fr;}
+  }
+  @media(max-width:600px){
+    .hero-trust{grid-template-columns:1fr;}
+    .lead-card{padding:28px 16px; border-radius:22px;}
+    .lead-form{padding:20px 16px;}
+    .starter{padding:18px; flex-direction:column; align-items:stretch; text-align:center;}
+  }
+  /* ---------- WhatsApp guide + header CTA ---------- */
+  .lf-status{font-size:13px; margin-top:12px; text-align:center; color:var(--teal-dark); font-weight:600;}
+  .lf-status a{color:var(--coral-dark); text-decoration:underline;}
+  .wa-guide{margin-top:18px; padding:16px; background:var(--teal-soft); border-radius:14px;}
+  .wa-guide b{display:block; font-size:14px; color:var(--teal-dark); margin-bottom:8px;}
+  .wa-guide ol{margin:0 0 10px 18px; padding:0; list-style:decimal;}
+  .wa-guide li{font-size:13px; color:var(--ink); margin-bottom:4px; line-height:1.5;}
+  .wa-guide p{font-size:12.5px; line-height:1.5;}
+  .wa-guide a{color:var(--coral-dark); font-weight:700; text-decoration:underline;}
+  .sarita-quote{margin-top:22px; padding:20px 22px; background:#fff; border-left:4px solid var(--coral); border-radius:14px; box-shadow:0 10px 26px rgba(0,0,0,.14);}
+  .sarita-quote p{color:var(--ink); font-size:16px; line-height:1.6; font-style:italic;}
+  .sarita-quote cite{display:block; margin-top:8px; font-style:normal; font-weight:700; font-size:14px; color:var(--ink);}
+    @media(max-width:600px){.nav-actions .nav-cta{padding:9px 12px; font-size:12px;}}
+  /* ---------- header: one clean row on desktop, drop-down on mobile ---------- */
+  header .navbar{flex-wrap:nowrap; gap:16px;}
+  header .brand, header .nav-actions{flex-shrink:0;}
+  header nav.links button, header nav.links a{white-space:nowrap; font-size:14.5px; line-height:22px; padding:8px 13px;}
+  header nav.links a.nav-intl{background:var(--teal-soft); color:var(--teal-dark); font-weight:700;}
+  header nav.links a.nav-intl:hover{background:var(--teal); color:#fff;}
+  @media(min-width:1041px){
+    header nav.links{display:flex;}
+    header .burger, header .mobile-panel, header .mobile-panel.open{display:none;}
+  }
+  @media(max-width:1040px){
+    header nav.links{display:none;}
+    header .burger{display:flex; justify-content:center; align-items:center; width:44px; height:44px;}
+    header .mobile-panel{display:none; padding:4px 20px 14px; max-height:calc(100vh - 160px); overflow-y:auto; box-shadow:0 14px 24px rgba(36,28,21,.10);}
+    header .mobile-panel.open{display:flex;}
+    header .mobile-panel button, header .mobile-panel a{display:block; width:100%; text-align:left; font-family:var(--body); font-size:15.5px; font-weight:600; line-height:22px; color:var(--ink); padding:13px 6px; border-bottom:1px solid var(--line); border-radius:0;}
+    header .mobile-panel > :last-child{border-bottom:0;}
+  }
+  @media(max-width:700px){.view .card-grid{grid-template-columns:1fr;}}
+  @media(max-width:600px){
+    .wrap.hero{padding-left:18px; padding-right:18px;}
+    header .navbar{padding:10px 12px; gap:8px;}
+    header .brand{font-size:15px; gap:6px;}
+    header .brand .mark{width:20px; height:20px;}
+    header .nav-actions{gap:4px;}
+    header .nav-actions .nav-cta{padding:8px 10px; font-size:11px;}
+  }
+  @media(min-width:601px){.wrap.hero{padding-left:28px; padding-right:28px;}}
+  @media(max-width:370px){header .nav-actions .nav-cta{display:none;}}
 </style>
 </head>
 <body>
@@ -386,26 +597,22 @@
     <a class="brand" href="/" onclick="showView('home');return false;"><span class="mark"></span>ShapeWithSarita</a>
     <nav class="links">
       <button data-view="programs">Programs</button>
-      <button data-view="tools">Free Tools</button>
-      <a class="nav-intl" href="/international-clients/">🌍 International Clients</a>
+      <a href="/international-clients/" class="nav-intl">🌍 International Programs</a>
+      <button data-view="how-it-works">How it works</button>
       <button data-view="about">About</button>
       <button data-view="faq">FAQ</button>
-      <a href="/blog/">Blog</a>
-      <a href="/stronger-after-60/">For Seniors 60+</a>
     </nav>
     <div class="nav-actions">
-      <button class="btn btn-primary" onclick="location.href='/7-day-plan-99/'">7-Day Plan · ₹99</button>
+      <button class="btn btn-primary nav-cta" onclick="goConsult()">💬 Tell me your routine</button>
       <button class="burger" aria-label="Menu" onclick="document.getElementById('mobilePanel').classList.toggle('open')"><span></span><span></span><span></span></button>
     </div>
   </div>
   <div class="mobile-panel" id="mobilePanel">
     <button data-view="programs">Programs</button>
-    <button data-view="tools">Free Tools</button>
-    <a href="/international-clients/">International Clients 🌍</a>
+    <a href="/international-clients/">🌍 International Programs</a>
+    <button data-view="how-it-works">How it works</button>
     <button data-view="about">About</button>
     <button data-view="faq">FAQ</button>
-    <a href="/blog/">Blog</a>
-    <a href="/stronger-after-60/">For Seniors 60+</a>
   </div>
 </header>
 
@@ -420,12 +627,12 @@
         <h1>Online Weight Loss &amp; Lifestyle Coach for Indian Women: <span class="hl">Get Fit Without Giving Up Your Family Life.</span></h1>
         <p class="lede">Lose weight with an Indian diet plan built on the roti, dal and sabzi you already cook, 20-minute home workouts and daily WhatsApp coaching from a Certified Nutrition &amp; Fitness Coach.</p>
         <div class="hero-ctas">
-                  <button class="btn btn-primary" onclick="location.href='/7-day-plan-99/'">Get My 7-Day Plan for ₹99</button>
-          <button class="btn btn-ghost" onclick="window.open('https://wa.me/917903805368?text=Hi%20Sarita,%20I%20want%20to%20know%20more%20about%20your%20coaching.','_blank')">💬 Chat on WhatsApp</button>
-          <a class="btn btn-text" href="/international-clients/">🌍 Living abroad? International coaching</a>
+          <button class="btn btn-primary" onclick="location.href='/7-day-plan-99/'">Get My 7-Day Plan for ₹99</button>
+          <button class="btn btn-ghost" onclick="goConsult()">💬 Tell me your routine</button>
         </div>
+        <ul class="hero-trust"><li>1-to-1 with a certified coach</li><li>Customised Indian diet plan</li><li>Weekly progress report</li><li>Daily WhatsApp support</li></ul>
+        <p class="hero-abroad"><a href="/international-clients/">Living abroad? See international coaching →</a></p>
         <div class="coachline"><img src="cochsarita.jpeg" alt="Sarita Nawar, certified nutrition coach" width="56" height="56" fetchpriority="high"><span><b>Sarita Nawar</b><br>Certified Nutrition & Fitness Coach<br>Lifestyle and habit change</span></div>
-        <div style="margin-top:16px;padding:16px;border-left:4px solid #DD5B3E;background:#fff;color:#241C15;border-radius:10px"><p><i>“I know you look after everyone first. Tell me about your day, and we’ll find one small step that fits it.”</i> <b>– Sarita</b></p><a class="btn btn-primary" style="margin-top:12px" href="https://wa.me/917903805368?text=Hi%20Sarita,%20here%20is%20my%20daily%20routine:%20" target="_blank" rel="noopener">💬 Tell me your routine</a></div>
       </div>
       <div class="hero-stage" id="heroStage">
         <div class="stage-fallback" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -446,76 +653,106 @@
   </div>
 
   
-  <div class="wrap" style="padding-top:40px;padding-bottom:40px;text-align:center">
-    <p style="margin-bottom:20px;font-weight:600"><a href="/december-reset/">🌿 December Reset: 21 days, ₹999</a> &nbsp;|&nbsp; <a href="/plans/">See coaching plans</a></p>
-    <h2>Does this sound like you?</h2>
-    <p style="margin:12px 0">“I eat last.”<br>“I start on Monday and stop by Thursday.”<br>“I have no time for a gym.”</p>
-    <p style="margin-bottom:28px;font-weight:600">Then let’s start small, together.</p>
-    <h2>What do you want help with?</h2>
-    <p class="lede" style="margin:12px auto 20px">Tap one and message me on WhatsApp. Tell me your routine and food habits, and we will see what fits.</p>
-    <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center"><a class="btn btn-primary" href="https://wa.me/917903805368?text=Hi%20Sarita,%20I%20want%20to%20lose%20weight." target="_blank" rel="noopener">Lose weight</a><a class="btn btn-primary" href="https://wa.me/917903805368?text=Hi%20Sarita,%20I%20want%20to%20build%20healthy%20habits." target="_blank" rel="noopener">Build healthy habits</a><a class="btn btn-primary" href="https://wa.me/917903805368?text=Hi%20Sarita,%20I%20want%20to%20get%20stronger." target="_blank" rel="noopener">Get stronger</a><a class="btn btn-primary" href="https://wa.me/917903805368?text=Hi%20Sarita,%20I%20live%20outside%20India%20and%20want%20coaching." target="_blank" rel="noopener">I live abroad</a></div>
-    <p style="margin-top:18px">International clients welcome. Coaching is priced in USD, and I share payment details on WhatsApp.</p>
-    <p style="margin-top:12px;font-weight:600">#ShapeWithSarita #IndianDietPlan #HealthyHabits #LifestyleCoach #HabitChangeCoach #WeightLossForWomen #HomeWorkout #StrongIndianWomen</p>
-  </div>
-
-  <div class="wrap">
-    <div class="two-col">
-      <div>
-        <div class="eyebrow">Why ShapeWithSarita is different</div>
-        <h2>An Indian diet plan for weight loss, with a real coach beside you.</h2>
-      </div>
-      <div>
-        <p class="lede">Most weight loss advice assumes you have a spare hour, a separate diet kitchen and a gym membership. Real life does not work that way. This is nutrition and fitness coaching designed around cooking for the family, busy schedules and starting over without shame.</p>
-        <div class="chip-row">
-          <span class="chip"><span class="x">✕</span>Crash diets</span>
-          <span class="chip"><span class="x">✕</span>Separate family meals</span>
-          <span class="chip"><span class="x">✕</span>Gym dependency</span>
-          <span class="chip"><span class="x">✕</span>Extreme workouts</span>
-        </div>
-        <button class="btn btn-primary" style="margin-top:28px;" onclick="showView('how-it-works')">See How It Works</button>
-      </div>
+  <div class="wrap blk">
+    <div class="sound">
+      <h2>Does this sound like you?</h2>
+      <div class="quote-row"><span>“I eat last.”</span><span>“I start on Monday and stop by Thursday.”</span><span>“I have no time for a gym.”</span></div>
+      <p class="sound-end">Then let’s start small, together.</p>
     </div>
   </div>
 
-  <div class="wrap" style="padding-top:88px;">
+  <div class="wrap blk why">
+    <div class="eyebrow">Why ShapeWithSarita is different</div>
+    <h2>One coach. One client. <span class="hl">Personal, never AI.</span></h2>
+    <p class="lede">Sarita herself plans your food, checks your progress every week and answers your messages. No groups, no chatbots.</p>
+    <div class="why-grid">
+      <div class="why-card"><span class="why-ic">🤝</span><h3>1-to-1 online coaching</h3><p>Just you and Sarita. She learns your routine, family meals and health history first.</p></div>
+      <div class="why-card"><span class="why-ic">🍛</span><h3>Diet made only for you</h3><p>A customised Indian diet plan built around your own kitchen, with no separate family meals.</p></div>
+      <div class="why-card"><span class="why-ic">📊</span><h3>Weekly progress report</h3><p>A personal review of your weight, measurements and habits, with clear changes for next week.</p></div>
+      <div class="why-card"><span class="why-ic">💬</span><h3>Close by, every day</h3><p>Daily WhatsApp check-ins with a real person who helps you restart without shame.</p></div>
+    </div>
+  </div>
+
+  <div class="wrap blk">
+    <div class="eyebrow">How it works</div>
+    <h2>Start in 3 simple steps.</h2>
+    <ol class="how-steps">
+      <li><span class="how-n">1</span><h3>Share your routine</h3><p>Fill the short form or message Sarita your goal, daily routine and food habits.</p></li>
+      <li><span class="how-n">2</span><h3>Get your custom plan</h3><p>Sarita builds your Indian diet and 20-minute home workouts around your life.</p></li>
+      <li><span class="how-n">3</span><h3>Check in and improve</h3><p>Daily WhatsApp support and a weekly report, with your plan adjusted as you go.</p></li>
+    </ol>
+  </div>
+
+  <div class="wrap blk">
     <div class="eyebrow">Programs</div>
-    <h2>Online weight loss programs for homemakers, working women, new mothers and seniors.</h2>
+    <h2>Choose your program and start this week.</h2>
+    <p class="lede" style="margin-top:12px">Online weight loss coaching for homemakers, working women, new mothers and seniors. Every program is 1-to-1 with Sarita.</p>
+    <div class="trust-strip"><span>✔ 1-to-1 personal coach</span><span>✔ Custom diet plan</span><span>✔ Weekly report</span><span>✔ Daily WhatsApp support</span></div>
     <div class="card-grid" id="homeProgramCards"></div>
-  </div>
-
-  <div class="wrap" style="padding-top:56px;">
-    <div class="band" style="background:linear-gradient(120deg,var(--teal-soft),#fff);border:1px solid var(--line)"><div><div class="eyebrow">Living outside India?</div><h2>Online weight loss coaching for Indian women in the USA, UK, UAE, Canada, Australia and Singapore</h2><p class="lede" style="margin-top:12px;">Keep your Indian kitchen. Indian meal plans built on ingredients you can buy locally, 20-minute home workouts and WhatsApp check-ins timed to your time zone, in one simple USD price.</p><div class="chip-row"><span class="chip">🇺🇸 USA</span><span class="chip">🇬🇧 UK</span><span class="chip">🇦🇪 UAE</span><span class="chip">🇨🇦 Canada</span><span class="chip">🇦🇺 Australia</span><span class="chip">🇸🇬 Singapore</span></div></div>
-    <div class="band-actions"><a class="btn btn-primary" href="/international-clients/">Explore international coaching</a><a class="btn btn-ghost" href="/7-day-plan-99/?cur=usd">7-day plan · $5</a></div></div>
-  </div>
-  <div class="wrap" style="padding-top:56px;">
-    <div class="band"><div><div class="eyebrow">For your parents</div><h2>Worried your mom or dad is getting weaker?</h2><p class="lede" style="margin-top:12px;">Stronger After 60: a simple Indian handbook with 33 illustrated exercises, a 12-week plan and a free 14-day nutrition plan.</p></div>
-    <div class="band-actions"><a class="btn btn-primary" href="/stronger-after-60/">See the ₹499 book</a><a class="btn btn-ghost" href="/stronger-after-60/#get">Free fall-proofing checklist</a></div></div>
-  </div>
-  <div class="wrap" style="padding-top:20px;">
-    <div class="band gold"><div><div class="eyebrow">Founding Client Program</div><h2>Online weight loss coaching for Indian women: join my first 5 clients</h2><p class="lede" style="margin-top:12px;">4 weeks of coaching with an Indian diet plan, 20-minute home workouts, daily WhatsApp check-ins and a weekly review. A special founding price in return for your honest feedback.</p><p style="margin-top:10px;font-weight:600;color:var(--ink);">Founding price: <strong>₹999</strong> in India &middot; <strong>$25</strong> outside India</p></div>
-    <div class="band-actions"><a class="btn btn-primary" href="https://wa.me/917903805368?text=Hi%20Sarita,%20I%20want%20to%20join%20as%20one%20of%20your%20first%205%20clients." target="_blank" rel="noopener">Apply on WhatsApp</a><button class="btn btn-ghost" onclick="showView('results')">See what is included</button></div></div>
-  </div>
-
-  <div class="wrap" style="padding-top:64px;">
-    <h2>Weight loss coaching built around Indian food and Indian family life</h2>
-    <p class="lede" style="margin-top:14px;max-width:760px;">ShapeWithSarita is an online weight loss and fitness coaching service for Indian women, run by Sarita Nawar, a Certified Nutrition & Fitness Coach. You do not need a gym, a separate diet menu or a free hour. Your Indian diet plan uses the same roti, dal, sabzi and rice your family already eats, with portions adjusted for your goal, so you never cook two meals.</p>
-    <div class="card-grid" style="grid-template-columns:repeat(2,1fr);margin-top:30px;">
-      <div class="prog-card"><h3>Weight loss for homemakers</h3><p>Simple 20-minute workouts at home and family-friendly meals. Read <a href="/blog/plan-family-meals-while-working-towards-fitness-goals.html" style="color:var(--coral-dark);font-weight:600;">how to plan family meals while working towards your fitness goals</a>.</p></div>
-      <div class="prog-card c-teal"><h3>Weight loss for working women</h3><p>Plans for long office hours, commutes and irregular meals. Start with a <a href="/blog/7-day-healthy-indian-meal-plan-for-busy-women.html" style="color:var(--coral-dark);font-weight:600;">7-day healthy Indian meal plan for busy women</a>.</p></div>
-      <div class="prog-card c-gold"><h3>Fitness after pregnancy</h3><p>A gentle, postpartum-friendly return to strength and energy that follows your baby's schedule. Check with your doctor before starting.</p></div>
-      <div class="prog-card c-ink"><h3>Exercise for seniors and parents</h3><p>Safe chair, balance and strength routines in the <a href="/stronger-after-60/" style="color:var(--coral-dark);font-weight:600;">Stronger After 60 handbook</a>, plus <a href="/blog/chair-exercises-for-senior-citizens-at-home.html" style="color:var(--coral-dark);font-weight:600;">chair exercises for senior citizens at home</a>.</p></div>
+    <div class="starter">
+      <div><b>Not ready to commit yet?</b><span>Start with the 7-day personal plan for just ₹99.</span></div>
+      <a class="btn btn-primary" href="/7-day-plan-99/">Start for ₹99</a>
     </div>
+  </div>
+
+  <div class="wrap blk" id="startForm">
+    <div class="lead-card">
+      <div class="lead-copy">
+        <div class="eyebrow">Tell me about your day</div>
+        <h2>Tell Sarita your goal. Get a personal reply.</h2>
+        <blockquote class="sarita-quote"><p>“I know you look after everyone first. Tell me about your day, and we’ll find one small step that fits it.”</p><cite>– Sarita</cite></blockquote>
+        <ul class="lead-list"><li>Reply from Sarita herself, not a bot</li><li>Honest advice on which program fits you</li><li>No pressure, no obligation</li></ul>
+      </div>
+      <form class="lead-form" id="leadForm" novalidate>
+        <label for="lfName">Your name</label>
+        <input id="lfName" type="text" autocomplete="name" placeholder="e.g. Priya" required>
+        <label for="lfPhone">WhatsApp number</label>
+        <input id="lfPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="e.g. 98765 43210" required>
+        <label for="lfGoal">My main goal</label>
+        <select id="lfGoal">
+          <option>Lose weight</option><option>Build healthy habits</option><option>Get stronger</option><option>Fitness after pregnancy</option><option>Fitness for my parents (60+)</option>
+        </select>
+        <label for="lfWhere">I live</label>
+        <select id="lfWhere"><option>In India</option><option>Outside India</option></select>
+        <p class="lf-err" id="lfErr" role="alert"></p>
+        <button class="btn btn-primary" type="submit">Send to Sarita on WhatsApp</button>
+        <p class="lf-status" id="lfStatus" role="status"></p>
+        <p class="lf-fine">Sarita replies personally. Your details are used only to reply to you. Results vary by individual.</p>
+        <div class="wa-guide">
+          <b>How it works after you send</b>
+          <ol>
+            <li>Fill this short form and tap “Send to Sarita on WhatsApp”. WhatsApp opens with your message ready. Press send.</li>
+            <li>You receive a reply on WhatsApp with a detailed form. Fill in your routine, food habits and health details, then send it back.</li>
+            <li>Sarita contacts you personally to fix a time for your consultation.</li>
+          </ol>
+          <p>WhatsApp not opening? Save <a href="https://wa.me/917903805368" target="_blank" rel="noopener">+91 79038 05368</a> and message “Hi”, or email <a href="mailto:diet@shapewithsarita.in">diet@shapewithsarita.in</a>.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="wrap blk">
+    <div class="more-grid">
+      <a class="more-card" href="/international-clients/"><span>🌍</span><h3>Living outside India?</h3><p>USA, UK, UAE, Canada, Australia and Singapore. Indian meal plans with local ingredients, priced in USD.</p><b>See international coaching →</b></a>
+      <a class="more-card" href="/stronger-after-60/"><span>👵</span><h3>For your parents</h3><p>Stronger After 60: 33 illustrated exercises, a 12-week plan and a free 14-day nutrition plan.</p><b>See the ₹499 book →</b></a>
+      <a class="more-card" href="https://wa.me/917903805368?text=Hi%20Sarita,%20I%20want%20to%20join%20as%20one%20of%20your%20first%205%20clients." target="_blank" rel="noopener"><span>⭐</span><h3>Founding client program</h3><p>4 weeks of coaching at a special founding price of ₹999 ($25 outside India) in return for honest feedback.</p><b>Apply on WhatsApp →</b></a>
+    </div>
+  </div>
+
+  <div class="wrap blk">
+    <h2>Weight loss coaching built around Indian food and family life</h2>
+    <p class="lede" style="margin-top:14px;max-width:760px;">ShapeWithSarita is an online weight loss and fitness coaching service for Indian women, run by Sarita Nawar, a Certified Nutrition & Fitness Coach. You do not need a gym, a separate diet menu or a free hour. Your Indian diet plan uses the same roti, dal, sabzi and rice your family already eats, with portions adjusted for your goal, so you never cook two meals.</p>
     <p class="lede" style="margin-top:26px;max-width:760px;">New to this? Read <a href="/blog/how-to-lose-weight-at-home-with-indian-food.html" style="color:var(--coral-dark);font-weight:600;">how to lose weight at home with Indian food</a> or the <a href="/blog/indian-diet-plan-for-weight-loss.html" style="color:var(--coral-dark);font-weight:600;">Indian diet plan for weight loss without cooking separate meals</a>.</p>
     <h2 style="margin-top:56px;">Weight loss coaching questions, answered</h2>
     <div style="max-width:760px;margin-top:18px;"><details style="border-bottom:1px solid var(--line);padding:16px 0;"><summary style="font-family:var(--display);font-weight:600;cursor:pointer;">Can I lose weight by eating Indian food?</summary><p style="margin-top:10px;font-size:15px;">Yes. Weight loss comes from eating slightly less energy than you use, getting enough protein and moving regularly. Roti, dal, sabzi, rice and curd can all fit when the portions are right. Your Indian diet plan adjusts portions instead of banning foods. Results vary from person to person.</p></details><details style="border-bottom:1px solid var(--line);padding:16px 0;"><summary style="font-family:var(--display);font-weight:600;cursor:pointer;">Do I need a gym or equipment for home workouts?</summary><p style="margin-top:10px;font-size:15px;">No. The workouts take about 20 minutes and are designed for home, with little or no equipment. You can add a gym later if you have access to one.</p></details><details style="border-bottom:1px solid var(--line);padding:16px 0;"><summary style="font-family:var(--display);font-weight:600;cursor:pointer;">How much does online weight loss coaching cost?</summary><p style="margin-top:10px;font-size:15px;">A 7-day starter plan is ₹99. Homemaker Elite and Fit Professional start at ₹2,999 for one month, with 12-week and 24-week options. The Stronger After 60 handbook for seniors is ₹499. International clients are priced in US dollars: the 7-day starter plan is $5, and coaching programs start from $69 a month.</p></details><details style="border-bottom:1px solid var(--line);padding:16px 0;"><summary style="font-family:var(--display);font-weight:600;cursor:pointer;">Do you coach women who live outside India?</summary><p style="margin-top:10px;font-size:15px;">Yes. Sarita coaches Indian women abroad online, with Indian meal plans using locally available ingredients and WhatsApp check-ins timed to your time zone.</p></details><details style="border-bottom:1px solid var(--line);padding:16px 0;"><summary style="font-family:var(--display);font-weight:600;cursor:pointer;">Is exercise safe for my parents over 60?</summary><p style="margin-top:10px;font-size:15px;">The Stronger After 60 handbook starts with seated and supported exercises and a 2-minute readiness check. It is general education, not medical advice, so please speak to a doctor first, especially with heart, bone, balance or blood pressure conditions.</p></details><details style="border-bottom:1px solid var(--line);padding:16px 0;"><summary style="font-family:var(--display);font-weight:600;cursor:pointer;">How do I start?</summary><p style="margin-top:10px;font-size:15px;">Choose the ₹99 7-day plan at the top of this page, pay, and send your details to Sarita on WhatsApp. She replies personally to understand your goal, food habits and routine.</p></details></div>
   </div>
 
-  <div class="wrap" style="padding-top:56px;">
+  <div class="wrap blk">
     <h2>Free guides and calculators for weight loss with Indian food</h2>
     <nav class="guide-grid" aria-label="Popular guides and tools"><a href="/blog/indian-diet-plan-for-weight-loss.html">Indian diet plan for weight loss</a><a href="/blog/7-day-healthy-indian-meal-plan-for-busy-women.html">7-day healthy Indian meal plan for busy women</a><a href="/blog/how-to-lose-weight-at-home-with-indian-food.html">How to lose weight at home with Indian food</a><a href="/blog/healthy-indian-evening-snacks-for-weight-loss.html">Healthy Indian evening snacks for weight loss</a><a href="/blog/weight-loss-plan-for-working-women-9-to-6-job.html">Weight loss plan for working women with a 9 to 6 job</a><a href="/blog/household-chores-vs-exercise-20-minute-home-workout.html">Household chores vs exercise: a 20-minute home workout</a><a href="/blog/pcos-thyroid-stress-weight-gain-food-and-exercise.html">PCOS, thyroid and stress weight gain: food and exercise</a><a href="/blog/12-week-plan-to-get-stronger-after-60.html">12-week plan to get stronger after 60</a><a href="/tools/protein-calculator.html">Free protein calculator</a><a href="/tools/calorie-deficit-calculator.html">Free calorie deficit calculator</a></nav>
   </div>
 
-  <div class="wrap" style="padding-top:6px;">
+  <div class="wrap blk-tight">
     <div class="cta-band">
       <div class="wrap">
         <h2>Ready to stop starting over every Monday?</h2>
@@ -561,6 +798,7 @@
     <div class="eyebrow">Programs</div>
     <h2>Built around your life stage, not a generic category.</h2>
     <p class="lede" style="margin-top:16px;">Every program includes an Indian-food-friendly nutrition plan, home-friendly workouts, and real accountability over WhatsApp, weekly reviews, or both.</p>
+    <button class="btn btn-whatsapp" style="margin-top:20px;" onclick="location.href='/international-clients/'">🌍 International Programs (USD)</button>
     <div class="card-grid" id="fullProgramCards"></div>
   </div>
 </section>
@@ -769,7 +1007,7 @@
         <ul>
           <li><a href="/#tools" onclick="showView('tools');return false;">Free Tools</a></li>
           <li><a href="/#programs" onclick="showView('programs');return false;">Programs</a></li>
-          <li><a href="/#intl-clients" onclick="showView('intl-clients');return false;">International Clients 🌍</a></li>
+          <li><a href="/international-clients/">International Programs 🌍</a></li>
           <li><a href="/#how-it-works" onclick="showView('how-it-works');return false;">How It Works</a></li>
           <li><a href="/#results" onclick="showView('results');return false;">Results</a></li>
         </ul>
@@ -799,7 +1037,7 @@
     </div>
   </div>
 </footer>
-<div class="mbar"><a class="m1" href="/7-day-plan-99/">7-Day Plan · ₹99</a><a class="m2" href="https://wa.me/917903805368?text=Hi%20Sarita,%20I%20want%20to%20know%20more." target="_blank" rel="noopener">💬 WhatsApp</a></div>
+<div class="mbar"><a class="m1" href="/7-day-plan-99/">7-Day Plan · ₹99</a><a class="m3" href="/international-clients/">🌍 International</a><a class="m2" href="https://wa.me/917903805368?text=Hi%20Sarita,%20I%20want%20to%20know%20more." target="_blank" rel="noopener">WhatsApp</a></div>
 <div id="jny" role="dialog" aria-modal="true" aria-label="Build your fitness and nutrition journey" hidden>
   <canvas id="jnyCanvas" aria-hidden="true"></canvas>
   <div class="jny-top"><div class="jny-bar"><i id="jnyProg"></i></div><button id="jnyClose" aria-label="Close journey builder">✕</button></div>
@@ -810,57 +1048,72 @@
 <div class="jny-nudge" id="jnyNudge" hidden><button data-jny>🌿 Fitness journey: build your plate in 60 seconds</button><button class="x" aria-label="Dismiss">✕</button></div>
 <script>window.SWS_NOBAR=1</script>
 
-<a class="float-wa" href="https://wa.me/917903805368?text=Hi%20Sarita,%20I%20want%20to%20know%20more%20about%20your%20coaching%20programs." target="_blank" aria-label="Chat on WhatsApp">💬</a>
 <div class="toast" id="toast"><span class="dot"></span><span id="toastText"></span></div>
 
 <script>
   const programs = [
-    {tag:'Homemakers', color:'', name:'Homemaker Elite', desc:"Specifically designed for homemakers and women managing full-time household responsibilities who prepare meals for their families and need a sustainable fitness routine without cooking separate food or joining a gym.", includes:['20-minute home workouts','Family-friendly Indian meals','Daily WhatsApp accountability','Weekly progress review','Pause plan 7-day (For 12-24 week plan only)'], durations:[{label:'1 Month', price:'₹2,999/-'},{label:'12 Weeks', price:'₹7,999/- (<s>₹9,999/-</s>)'},{label:'24 Weeks', price:'₹14,999/- (<s>₹17,999/-</s>)'}]},
-    {tag:'Working Women', color:'c-teal', name:'Fit Professional', desc:'Specifically designed for working women and career professionals juggling demanding 9-to-6 schedules, back-to-back meetings, daily commutes, irregular eating windows, and high-stress office environments.', includes:['20–30 minute workouts','Online food order friendly meals','Step & sleep targets','Weekly accountability','Pause plan 7-day (For 12-24 week plan only)'], durations:[{label:'1 Month', price:'₹2,999/-'},{label:'12 Weeks', price:'₹7,999/- (<s>₹9,999/-</s>)'},{label:'24 Weeks', price:'₹14,999/- (<s>₹17,999/-</s>)'}]},
-    {tag:'Senior Women', color:'c-teal', name:'Ageless Grace', desc:'Specifically designed for senior women and mature adults seeking dedicated long-term care focused on gentle, low-impact movement to enhance joint health, improve bone density, and maintain complete functional independence.', includes:['20–30 minute workouts','Home-style Indian meals','Gentle strength & balance routines','Weekly accountability'], duration:'8-24 weeks', price:'On request'},
-    {tag:'New Mothers', color:'c-gold', name:'New Mom Reset', desc:"A gentle, postpartum-friendly path back to strength and energy on your baby's schedule, not a fixed one.", includes:['Postpartum-safe movement','Energy-focused nutrition','Flexible daily check-ins','Monthly consultation'], duration:'8–24 weeks', price:'On request'},
+    {tag:'Homemakers', color:'', icon:'🏠', badge:'Start here', name:'Homemaker Elite', desc:"Specifically designed for homemakers and women managing full-time household responsibilities who prepare meals for their families and need a sustainable fitness routine without cooking separate food or joining a gym.", includes:['20-minute home workouts','Family-friendly Indian meals','Daily WhatsApp accountability','Weekly progress review','Pause plan 7-day (For 12-24 week plan only)'], durations:[{label:'1 Month', price:'₹2,999/-'},{label:'12 Weeks', price:'₹7,999/- (<s>₹9,999/-</s>)'},{label:'24 Weeks', price:'₹14,999/- (<s>₹17,999/-</s>)'}]},
+    {tag:'Working Women', color:'c-teal', icon:'💼', name:'Fit Professional', desc:'Specifically designed for working women and career professionals juggling demanding 9-to-6 schedules, back-to-back meetings, daily commutes, irregular eating windows, and high-stress office environments.', includes:['20–30 minute workouts','Online food order friendly meals','Step & sleep targets','Weekly accountability','Pause plan 7-day (For 12-24 week plan only)'], durations:[{label:'1 Month', price:'₹2,999/-'},{label:'12 Weeks', price:'₹7,999/- (<s>₹9,999/-</s>)'},{label:'24 Weeks', price:'₹14,999/- (<s>₹17,999/-</s>)'}]},
+    {tag:'Senior Women', color:'c-teal', icon:'🌼', name:'Ageless Grace', desc:'Specifically designed for senior women and mature adults seeking dedicated long-term care focused on gentle, low-impact movement to enhance joint health, improve bone density, and maintain complete functional independence.', includes:['20–30 minute workouts','Home-style Indian meals','Gentle strength & balance routines','Weekly accountability'], duration:'8-24 weeks', price:'On request'},
+    {tag:'New Mothers', color:'c-gold', icon:'🤱', name:'New Mom Reset', desc:"A gentle, postpartum-friendly path back to strength and energy on your baby's schedule, not a fixed one.", includes:['Postpartum-safe movement','Energy-focused nutrition','Flexible daily check-ins','Monthly consultation'], duration:'8–24 weeks', price:'On request'},
   ];
 
   const durationMap = {};
+  const DAYS = {'1 Month':30,'12 Weeks':84,'24 Weeks':168};
+  function renderPrice(d){
+    const nums = (d.price.match(/[\d,]+/g)||[]).map(n=>parseInt(n.replace(/,/g,''),10));
+    const cur = d.price.trim().charAt(0);
+    const now = nums[0];
+    const was = d.price.includes('<s>') ? nums[1] : null;
+    const days = DAYS[d.label];
+    const fmt = n => cur + n.toLocaleString('en-IN');
+    let h = `<div class="price-main">${fmt(now)}</div>`;
+    if(was) h += `<div class="price-was"><s>${fmt(was)}</s><span class="save-pill">Save ${fmt(was-now)}</span></div>`;
+    if(days) h += `<div class="price-day">Just ${cur}${Math.round(now/days)} a day · ${d.label}</div>`;
+    return h;
+  }
   function updateProgramPrice(selId){
     const entry = durationMap[selId];
     if(!entry) return;
     const idx = parseInt(document.getElementById(selId).value, 10);
-    document.getElementById(entry.priceId).innerHTML = entry.durations[idx].price;
+    document.getElementById(entry.priceId).innerHTML = renderPrice(entry.durations[idx]);
+  }
+  function enrollProgram(){
+    location.href='/plans/';
   }
 
   function programCard(p, full, prefix){
-    const list = full ? `<ul class="prog-list">${p.includes.map(i=>`<li>${i}</li>`).join('')}</ul>` : '';
-
-    let metaBlock;
+    const list = `<ul class="prog-list">${p.includes.map(i=>`<li>${i}</li>`).join('')}</ul>`;
+    let metaBlock, selId = '';
     if(p.durations){
-      const selId = `dur-${prefix}`;
+      selId = `dur-${prefix}`;
       const priceId = `price-${prefix}`;
       durationMap[selId] = { durations: p.durations, priceId };
       metaBlock = `
-        <div class="prog-meta">
-          <div class="prog-meta-row"><span>Duration</span>
-            <select id="${selId}" class="dur-select" onchange="updateProgramPrice('${selId}')">
-              ${p.durations.map((d,i)=>`<option value="${i}">${d.label}</option>`).join('')}
-            </select>
-          </div>
-          <div class="prog-meta-row"><span>Price</span><span id="${priceId}">${p.durations[0].price}</span></div>
+        <div class="prog-buy">
+          <label class="prog-dur-lbl" for="${selId}">Choose duration</label>
+          <select id="${selId}" class="dur-select" onchange="updateProgramPrice('${selId}')">
+            ${p.durations.map((d,i)=>`<option value="${i}">${d.label}</option>`).join('')}
+          </select>
+          <div class="price-box" id="${priceId}">${renderPrice(p.durations[0])}</div>
         </div>`;
     } else {
       metaBlock = `
-        <div class="prog-meta">
-          <div class="prog-meta-row"><span>Duration</span><span>${p.duration}</span></div>
-          <div class="prog-meta-row"><span>Price</span><span>${p.price}</span></div>
+        <div class="prog-buy">
+          <div class="prog-dur-lbl">Duration: ${p.duration}</div>
+          <div class="price-box"><div class="price-main price-quote">Custom plan</div><div class="price-day">Price shared on WhatsApp</div></div>
         </div>`;
     }
-
+    const cta = p.durations ? 'View Plan &amp; Enroll' : 'View Plan Details';
     return `<div class="prog-card ${p.color}">
-      <span class="prog-tag">${p.tag}</span>
+      ${p.badge?`<span class="prog-badge">${p.badge}</span>`:''}
+      <div class="prog-hero"><span class="prog-emoji">${p.icon||'🌿'}</span><span class="prog-tag">${p.tag}</span></div>
       <h3>${p.name}</h3>
       <p>${p.desc}</p>
       ${list}
       ${metaBlock}
-      <button class="btn btn-primary" onclick="window.open('https://wa.me/917903805368?text='+encodeURIComponent('Hi Sarita, I am interested in the ${p.name} program.'),'_blank')">Ask about this program on WhatsApp</button>
+      <button class="btn btn-primary" onclick="enrollProgram('${p.name}','${selId}')">${cta}</button>
+      <div class="prog-reply">⚡ Sarita replies personally</div>
     </div>`;
   }
   document.getElementById('homeProgramCards').innerHTML = programs.map((p,i)=>programCard(p,false,`home-${i}`)).join('');
@@ -868,9 +1121,9 @@
 
   const intlPrograms = [
     {tag:'Homemakers', color:'', name:'Homemaker Elite', desc:"For homemakers abroad managing the household who cook for the family and want a sustainable routine without separate meals or a gym.", includes:['20-minute home workouts','Indian meals using locally-available ingredients','Daily WhatsApp accountability, timed to your zone','Weekly progress review','Pause plan 7-day (For 12-24 week plan only)'], durations:[{label:'1 Month', price:'$69/-'},{label:'12 Weeks', price:'$179/- (<s>$207/-</s>)'},{label:'24 Weeks', price:'$329/- (<s>$414/-</s>)'}]},
-    {tag:'Working Women', color:'c-teal', name:'Fit Professional', desc:'For working women abroad juggling office or shift schedules, commutes, and irregular eating windows, without giving up Indian food.', includes:['20–30 minute workouts','Meal-prep &amp; takeaway-friendly plans','Step &amp; sleep targets','Weekly accountability call/WhatsApp','Pause plan 7-day (For 12-24 week plan only)'], durations:[{label:'1 Month', price:'$69/-'},{label:'12 Weeks', price:'$179/- (<s>$207/-</s>)'},{label:'24 Weeks', price:'$329/- (<s>$414/-</s>)'}]},
-    {tag:'New Mothers', color:'c-gold', name:'New Mom Reset', desc:"A gentle, postpartum-friendly path back to strength and energy on your baby's schedule — for mums settling in far from family support.", includes:['Postpartum-safe movement','Energy-focused Indian nutrition','Flexible daily check-ins','Monthly video consultation'], duration:'8–24 weeks', price:'On request'},
-    {tag:'Senior Women', color:'c-teal', name:'Ageless Grace', desc:'For senior Indian-origin women abroad seeking gentle, low-impact movement to support joint health, bone density and independence.', includes:['20–30 minute workouts','Locally-available-food-friendly meals','Step &amp; sleep targets','Weekly accountability'], duration:'8–24 weeks', price:'On request'},
+    {tag:'Working Women', color:'c-teal', icon:'💼', name:'Fit Professional', desc:'For working women abroad juggling office or shift schedules, commutes, and irregular eating windows, without giving up Indian food.', includes:['20–30 minute workouts','Meal-prep &amp; takeaway-friendly plans','Step &amp; sleep targets','Weekly accountability call/WhatsApp','Pause plan 7-day (For 12-24 week plan only)'], durations:[{label:'1 Month', price:'$69/-'},{label:'12 Weeks', price:'$179/- (<s>$207/-</s>)'},{label:'24 Weeks', price:'$329/- (<s>$414/-</s>)'}]},
+    {tag:'New Mothers', color:'c-gold', icon:'🤱', name:'New Mom Reset', desc:"A gentle, postpartum-friendly path back to strength and energy on your baby's schedule — for mums settling in far from family support.", includes:['Postpartum-safe movement','Energy-focused Indian nutrition','Flexible daily check-ins','Monthly video consultation'], duration:'8–24 weeks', price:'On request'},
+    {tag:'Senior Women', color:'c-teal', icon:'🌼', name:'Ageless Grace', desc:'For senior Indian-origin women abroad seeking gentle, low-impact movement to support joint health, bone density and independence.', includes:['20–30 minute workouts','Locally-available-food-friendly meals','Step &amp; sleep targets','Weekly accountability'], duration:'8–24 weeks', price:'On request'},
   ];
   document.getElementById('intlProgramCards').innerHTML = intlPrograms.map((p,i)=>programCard(p,true,`intl-${i}`)).join('');
 
@@ -1544,12 +1797,10 @@ const _o=window.open;window.open=function(u,...r){return _o.call(this,typeof u==
 <b style="display:block;padding:0 34px;font-size:18px">Ready to start your health journey? 🌿</b>
 <p style="margin:8px 0 12px">One small step is enough. Choose yours.</p>
 <a class="btn btn-primary" style="display:block;margin-bottom:8px" href="https://wa.me/917903805368?text=Hi%20Sarita,%20here%20is%20my%20daily%20routine:%20" target="_blank" rel="noopener">💬 Talk to me on WhatsApp</a>
-<a style="display:block;padding:8px;font-weight:600;color:#B84226" href="/7-day-plan-99/">7-day starter plan, ₹99 / $5</a>
-<a id="swsDec" style="display:block;padding:8px;font-weight:600;color:#B84226" href="/december-reset/">December Reset, ₹999</a></div>
+<a style="display:block;padding:8px;font-weight:600;color:#B84226" href="/7-day-plan-99/">7-day starter plan, ₹99 / $5</a></div>
 <script>
 (function(){
   var box=document.getElementById('swsPop'), done=false;
-  if(new Date() >= new Date(2027,0,1)) document.getElementById('swsDec').remove();
   document.getElementById('swsX').onclick=function(){ box.hidden=true; };
   box.addEventListener('click',function(e){ var a=e.target.closest('a'); if(a) (window.dataLayer=window.dataLayer||[]).push({event:'popup_click',offer:a.textContent}); });
   function show(){ if(done) return; done=true; box.hidden=false; try{localStorage.setItem('sws_start','1');}catch(e){} }
@@ -1558,6 +1809,36 @@ const _o=window.open;window.open=function(u,...r){return _o.call(this,typeof u==
   setTimeout(show,30000);
   window.addEventListener('scroll',function(){ if(window.scrollY>300 && window.scrollY+window.innerHeight > document.documentElement.scrollHeight/2) show(); },{passive:true});
 })();
+</script>
+<script>
+(function(){
+  var f=document.getElementById('leadForm'); if(!f) return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=document.getElementById('lfName').value.trim(), ph=document.getElementById('lfPhone').value.replace(/[^\d+]/g,''), err=document.getElementById('lfErr');
+    if(n.length<2){err.textContent='Please enter your name.';return;}
+    if(ph.replace(/\D/g,'').length<8){err.textContent='Please enter a valid WhatsApp number.';return;}
+    err.textContent='';
+    var g=document.getElementById('lfGoal').value, w=document.getElementById('lfWhere').value;
+    var msg='Hi Sarita, my name is '+n+'. My goal: '+g+'. I live '+w.toLowerCase()+'. My WhatsApp: '+ph+'. Please guide me on the best program.';
+    try{(window.dataLayer=window.dataLayer||[]).push({event:'lead_form_submit',goal:g,region:w});}catch(_){}
+    var url='https://wa.me/917903805368?text='+encodeURIComponent(msg);
+    var st=document.getElementById('lfStatus');
+    st.innerHTML='Opening WhatsApp… If nothing happens, <a href="'+url+'" target="_blank" rel="noopener">tap here to message Sarita</a>.';
+    window.open(url,'_blank');
+  });
+})();
+</script>
+<script>
+function goConsult(){
+  var go=function(){var el=document.getElementById('startForm'); if(el) el.scrollIntoView({behavior:'smooth'});};
+  var home=document.getElementById('home');
+  if(home && !home.classList.contains('active')){ showView('home'); setTimeout(go,60); } else { go(); }
+}
+document.addEventListener('click',function(e){
+  var a=e.target.closest('a[href*="wa.me"]'); if(!a) return;
+  try{ (window.dataLayer=window.dataLayer||[]).push({event:'whatsapp_click'}); if(typeof gtag==='function') gtag('event','whatsapp_click',{link_url:a.href}); }catch(_){}
+});
 </script>
 </body>
 </html>
